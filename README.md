@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Firdaus 👋
+# Hi there, I'm Firdaus 
 
 ### Information Technology Undergraduate | Data Analytics
 
